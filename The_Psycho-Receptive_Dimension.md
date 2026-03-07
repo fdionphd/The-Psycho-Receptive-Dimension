@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-05-15
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398530
 **Subject:** Consciousness Studies
@@ -190,4 +190,4 @@ The study of the Psycho-Receptive Dimension moves the Quantum Mindfulness framew
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Psycho-Receptive Dimension: Structural Dynamics of Intentionality and Phenomenological Stabilization*. TUOS Press. DOI: [10.5281/zenodo.18398530](https://doi.org/10.5281/zenodo.18398530). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
+Dion Fryson, Ph.D. (2024). *The Psycho-Receptive Dimension: Structural Dynamics of Intentionality and Phenomenological Stabilization*. TUOS Press. DOI: [10.5281/zenodo.18398530](https://doi.org/10.5281/zenodo.18398530). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
